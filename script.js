@@ -1,7 +1,9 @@
 var EMBEDDED_API_KEY = "sk-r0D5jXRcBFK3N03s72mXBWejWxyzjsknRvuqxSXWv91lI4dP";
 var FIXED_MODEL = "gpt-4o-mini";
 var API_URLS = ["https://api.openai.com/v1/chat/completions", "https://1xai.ir/v1/chat/completions"];
-var EMAILJS_PUBLIC = "-2Esj3E_RRd3I0H9_";
+
+// ⚠️ کلید عمومی جدید شما در اینجا قرار گرفت
+var EMAILJS_PUBLIC = "tlbAbbFFuxed5n0eO"; 
 var EMAILJS_SERVICE = "service_ahuvevr";
 var EMAILJS_TEMPLATE = "template_iy6tf3o";
 
@@ -100,13 +102,13 @@ document.getElementById("saveKeys").onclick = function () {
 
 function makeCode() { return Math.floor(100000 + Math.random() * 900000).toString(); }
 
-// ⚠️ بخش اصلاح شده ارسال ایمیل
+// ⚠️ تابع ارسال ایمیل (اصلاح شده برای هماهنگی با {{user_email}} در قالب)
 async function sendLoginEmail(name, email, code) {
     if (typeof emailjs === "undefined") throw new Error("emailjs-load");
     
-    // ما فقط user_email را ارسال می‌کنیم تا با {{user_email}} در قالب هماهنگ باشد
+    // فقط user_email را می‌فرستیم تا با قالب شما هماهنگ باشد
     return emailjs.send(EMAILJS_SERVICE, EMAILJS_TEMPLATE, {
-        user_email: email,   // 👈 این نام باید دقیقاً با نام متغیر در قالب EmailJS یکی باشد
+        user_email: email,   
         user_name: name,
         code: code,
         time: "15 minutes"
@@ -344,4 +346,4 @@ renderPreview();
 addMsg(getGreeting(), "bot");
 if (!getApiKey()) {
     statusEl.textContent = "کلید تنظیم نشده";
-      }
+        }
