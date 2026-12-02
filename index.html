@@ -4,71 +4,52 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>ارزون هوش | چت ChatGPT کهکشانی</title>
-<link rel="stylesheet" href="style.css?v=7" />
+<link rel="stylesheet" href="style.css?v=8" />
 </head>
 <body>
+<!-- پس‌زمینه‌های متحرک -->
 <canvas id="stars"></canvas>
 <div class="nebula"></div>
-<div id="onboarding" class="onboarding">
-<div class="ob-card">
-<div class="ob-logo">✨ ارزون هوش</div>
-<div id="obStep1">
-<h2>به کهکشان خوش اومدی!</h2>
-<p>برای شروع اولین گفتگو، اسمت و ایمیلت رو بگو تا کد ورود به گوشیت بیاد</p>
-<label>نام نمایشی</label>
-<input type="text" id="userName" placeholder="مثلاً امیر" />
-<label>ایمیل</label>
-<input type="email" id="userEmail" dir="ltr" placeholder="you@mail.com" />
-<button id="startBtn">ارسال کد ورود 🚀</button>
-<span id="obError" class="ob-error"></span>
-</div>
-<div id="obStep2" style="display:none">
-<h2>کد تأیید رو بزن</h2>
-<p id="codeHint">کد ۶ رقمی به ایمیلت فرستادیم. اون رو اینجا وارد کن.</p>
-<label>کد ۶ رقمی</label>
-<input type="text" id="verifyCode" dir="ltr" inputmode="numeric" maxlength="6" placeholder="123456" />
-<button id="verifyBtn">تأیید و ورود ✨</button>
-<button id="resendBtn" class="link-btn">ارسال دوباره کد</button>
-<span id="obCodeError" class="ob-error"></span>
-</div>
-</div>
-</div>
+<div class="aurora"></div>
+
 <header class="header">
-<div class="logo">✨ ارزون هوش</div>
-<div class="subtitle">چت اختصاصی ChatGPT ـ نسخه‌ی کهکشانی</div>
+    <div class="logo">✨ ارزون هوش</div>
+    <div class="subtitle">چت اختصاصی ChatGPT ـ نسخه‌ی کهکشانی</div>
 </header>
+
 <main class="wrap">
-<div class="controls">
-<div class="model-badge">متصل به ChatGPT • GPT-4o Mini</div>
-<div class="ctrl">
-<label>خلاقیت: <span id="tempVal">0.7</span></label>
-<input type="range" id="temp" min="0" max="1.5" step="0.1" value="0.7" />
-</div>
-<button id="clear" class="ghost-btn">پاک کردن چت</button>
-<details class="key-details">
-<summary>تنظیم کلید</summary>
-<label>کلید (sk-...)</label>
-<input type="password" id="apiKeyInput" dir="ltr" placeholder="sk-..." />
-<button id="saveKeys">ذخیره کلید</button>
-</details>
-<p id="status" class="status">آماده‌ی پرواز در کهکشان 🪐</p>
-</div>
-<section class="chat-card">
-<div id="messages" class="messages"></div>
-<div id="preview" class="preview"></div>
-<div class="input-row">
-<input type="text" id="input" placeholder="پیامت را به ChatGPT بنویس..." />
-<div class="btns">
-<button id="imgBtn" class="mini-btn">عکس</button>
-<button id="fileBtn" class="mini-btn">فایل</button>
-<button id="send" class="send-btn"><span class="send-text">ارسال</span></button>
-</div>
-<input type="file" id="imgInput" accept="image/*" hidden />
-<input type="file" id="fileInput" accept=".txt,.md,.csv,.json,.js,.py,.html,.css" hidden />
-</div>
-</section>
+    <div class="controls">
+        <div class="model-badge">متصل به ChatGPT • GPT-4o Mini</div>
+        <div class="ctrl">
+            <label>خلاقیت: <span id="tempVal">0.7</span></label>
+            <input type="range" id="temp" min="0" max="1.5" step="0.1" value="0.7" />
+        </div>
+        <button id="clear" class="ghost-btn">پاک کردن چت</button>
+        <details class="key-details">
+            <summary>تنظیم کلید API</summary>
+            <label>کلید (sk-...)</label>
+            <input type="password" id="apiKeyInput" dir="ltr" placeholder="sk-..." />
+            <button id="saveKeys">ذخیره کلید</button>
+        </details>
+        <p id="status" class="status">آماده‌ی پرواز در کهکشان 🪐</p>
+    </div>
+
+    <section class="chat-card">
+        <div id="messages" class="messages"></div>
+        <div id="preview" class="preview"></div>
+        <div class="input-row">
+            <input type="text" id="input" placeholder="پیامت را به ChatGPT بنویس..." />
+            <div class="btns">
+                <button id="imgBtn" class="mini-btn">📷 عکس</button>
+                <button id="fileBtn" class="mini-btn">📁 فایل</button>
+                <button id="send" class="send-btn"><span class="send-text">ارسال 🚀</span></button>
+            </div>
+            <input type="file" id="imgInput" accept="image/*" hidden />
+            <input type="file" id="fileInput" accept=".txt,.md,.csv,.json,.js,.py,.html,.css" hidden />
+        </div>
+    </section>
 </main>
-<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
-<script src="script.js?v=7"></script>
+
+<script src="script.js?v=8"></script>
 </body>
-</html>
+              </html>
