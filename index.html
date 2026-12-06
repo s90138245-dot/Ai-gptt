@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎮 بازی + آب‌وهوا + یادگیری</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>🎮 بازی + 🌤️ آب‌وهوا + 🧠 یادگیری</h1>
+    <nav id="navbar"></nav>
+  </header>
+  <main id="view"></main>
+  <div id="notifications"></div>
+</div>
+
+<script type="module" src="main.js"></script>
+
+<!-- بارگذاری ماژول‌ها به ترتیب -->
+<script type="module">
+  import './js/core/math.js';
+  import './js/core/matrix.js';
+  import './js/core/activation.js';
+  import './js/core/loss.js';
+  import './js/core/optimizer.js';
+  import './js/core/random.js';
+  import './js/core/neural-net.js';
+  import './js/utils/dom.js';
+  import './js/utils/format.js';
+  import './js/utils/events.js';
+  import './js/utils/logger.js';
+  import './js/config/config.js';
+  import './js/config/constants.js';
+  import './js/config/routes.js';
+  import './js/data/storage.js';
+  import './js/data/dataset.js';
+  import './js/data/weather-data.js';
+  import './js/data/game-data.js';
+  import './js/weather/simulator.js';
+  import './js/weather/predictor.js';
+  import './js/weather/chart.js';
+  import './js/weather/weather-model.js';
+  import './js/weather/weather-ui.js';
+  import './js/game/guess-game.js';
+  import './js/game/reaction-game.js';
+  import './js/game/scoreboard.js';
+  import './js/game/game-model.js';
+  import './js/game/game-ui.js';
+  import './js/learning/trainer.js';
+  import './js/learning/evaluator.js';
+  import './js/learning/model-manager.js';
+  import './js/learning/learning-ui.js';
+  import './js/ui/notifications.js';
+  import './js/ui/modal.js';
+  import './js/ui/theme.js';
+  import './js/ui/router.js';
+  import './js/ui/navbar.js';
+</script>
+</body>
+</html>
